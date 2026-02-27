@@ -1,0 +1,20 @@
+/* styles.css */
+:root {
+/* CSS HEX */
+--vintage-lavender: #966b9dff;
+--dusty-rose: #c98686ff;
+--light-caramel: #f2b880ff;
+--seashell: #fff4ecff;
+--powder-petal: #e7cfbcff;
+}
+
+body {
+background-color: var(--dusty-rose);
+}
+h1 {
+  color: var(--light-carame);
+}
+
+.col {
+  border: 1px solid red;
+}
